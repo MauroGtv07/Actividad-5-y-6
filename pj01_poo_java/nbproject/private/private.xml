@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/Main.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/models/RolModel.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/models/UserModel.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/models/CustomerModel.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/controllers/DashboardController.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/controllers/LandingController.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/controllers/LoginController.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/controllers/LogoutController.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/controllers/RegisterController.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/controllers/RolesController.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/controllers/UsersController.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/dashboard/DashboardView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/landing/LandingView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/landing/LoginView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/landing/RegisterView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/roles/RolCreateView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/roles/RolReadView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/roles/RolUpdateView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/roles/RolesView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/customers/CustomerCreateView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/customers/CustomerReadView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/customers/CustomerUpdateView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/customers/CustomersView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/users/UserCreateView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/users/UserReadView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/users/UserUpdateView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/users/UsersView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/routes/RouterControllers.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/roles/RolByIdView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/customers/CustomerByIdView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/users/UserByIdView.java</file>
+            <file>file:/C:/Users/sport/OneDrive/Documentos/NetBeansProjects/pj01_poo_java/src/views/modules/users/users/UsersMainView.java</file>
+        </group>
+    </open-files>
+</project-private>
